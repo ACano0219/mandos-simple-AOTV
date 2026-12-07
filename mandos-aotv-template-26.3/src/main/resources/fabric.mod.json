@@ -1,17 +1,17 @@
 {
 	"schemaVersion": 1,
 	"id": "mandos-aotv",
-	"version": "${version}",
+	"version": "$1",
 	"name": "mando's AOTV",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Tired of accidentally pressing your AOTV keybind when you play normal Minecraft and right-clicking like a fool? Ever wanted that sweet, sweet convenience that SkyBlock has spoiled it's players with? Look no further! This mod aims to implement the AOTE's functionality as close to accurate as possible! The best part? It's NOT vibecoded! Sorry Squid, I'm not skipping any meals!",
 	"authors": [
-		"Me!"
+		"Siegebroken"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
-	"license": "CC0-1.0",
+	"license": "CC0-1.0 and MIT",
 	"icon": "assets/mandos-aotv/icon.png",
 	"environment": "*",
 	"entrypoints": {

@@ -3,9 +3,15 @@ package mod.acano.aotv;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
+import net.minecraft.world.item.Item;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+
+import mod.acano.aotv.item.ModItems;
+import net.minecraft.world.item.Item;
+import java.util.function.Function;
+
 
 public class MandoSAOTV implements ModInitializer {
 	public static final String MOD_ID = "mandos-aotv";
@@ -22,7 +28,10 @@ public class MandoSAOTV implements ModInitializer {
 		// Proceed with mild caution.
 
 		LOGGER.info("Hello Fabric world!");
+		ModItems.RegisterModItems();
 	}
+
+
 
 	public static Identifier id(String path) {
 		return Identifier.fromNamespaceAndPath(MOD_ID, path);

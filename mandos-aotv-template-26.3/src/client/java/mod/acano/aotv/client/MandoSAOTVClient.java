@@ -1,4 +1,4 @@
-package com.example.client;
+package mod.acano.aotv.client;
 
 import net.fabricmc.api.ClientModInitializer;
 

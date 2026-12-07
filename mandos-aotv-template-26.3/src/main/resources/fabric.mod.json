@@ -1,8 +1,8 @@
 {
 	"schemaVersion": 1,
 	"id": "mandos-aotv",
-	"version": "$1",
-	"name": "mando's AOTV",
+	"version": "1",
+	"name": "Mando's Simple AOTV",
 	"description": "Tired of accidentally pressing your AOTV keybind when you play normal Minecraft and right-clicking like a fool? Ever wanted that sweet, sweet convenience that SkyBlock has spoiled it's players with? Look no further! This mod aims to implement the AOTE's functionality as close to accurate as possible! The best part? It's NOT vibecoded! Sorry Squid, I'm not skipping any meals!",
 	"authors": [
 		"Siegebroken"
@@ -16,10 +16,10 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.MandoSAOTV"
+			"mod.acano.aotv.MandoSAOTV"
 		],
 		"client": [
-			"com.example.client.MandoSAOTVClient"
+			"mod.acano.aotv.client.MandoSAOTVClient"
 		]
 	},
 	"mixins": [

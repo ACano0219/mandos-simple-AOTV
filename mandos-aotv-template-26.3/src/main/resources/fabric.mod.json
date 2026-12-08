@@ -20,7 +20,10 @@
 		],
 		"client": [
 			"mod.acano.aotv.client.MandoSAOTVClient"
-		]
+		],
+		"fabric-datagen": [ 
+      		"mod.acano.aotv.datagen.MandoSAOTVDataGenerator"
+    	] 
 	},
 	"mixins": [
 		"mandos-aotv.mixins.json",

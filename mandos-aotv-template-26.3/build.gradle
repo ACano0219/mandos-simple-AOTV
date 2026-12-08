@@ -54,6 +54,12 @@ java {
 	targetCompatibility = JavaVersion.VERSION_25
 }
 
+fabricApi {
+	configureDataGeneration() {
+		client = true
+	}
+}
+
 jar {
 	def projectName = project.name
 	inputs.property "projectName", projectName
